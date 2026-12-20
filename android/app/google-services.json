@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "79899645288",
+    "project_id": "katalog-buku-kelompok1",
+    "storage_bucket": "katalog-buku-kelompok1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79899645288:android:d029f2252cc4b67ac1b2dd",
+        "android_client_info": {
+          "package_name": "com.example.katalog_buku"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD16u_-do86FN5f6swYm7c6113FCGC0xyc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

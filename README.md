@@ -1,1 +1,25 @@
-# kelompok1-Pencarian-Katalog-Buku
+# Katalog Buku - Kelompok 1
+
+Aplikasi pencarian katalog buku berbasis Flutter (Google Books API) dengan Firebase Cloud Firestore.
+
+## Anggota & Peran
+| Nama | NIM | Peran |
+|---|---|---|
+| CAHYO NDARU SURYO BAWONO | 112025002 | Ketua, Setup Flutter & Firebase, Review |
+| FIRLIANA AULIA RAMADHANI | 112025004 | UI/UX: Login, Katalog, Form Peminjaman |
+| EKA AFIF MAULANA | 112025005 | UI/UX Riwayat Peminjaman, Dokumentasi |
+
+## Desain
+Link Figma: diisi oleh FIRLI
+
+## Teknologi
+Flutter, Google Books API, Firebase Cloud Firestore
+
+## Cara Menjalankan
+1. `git clone https://github.com/USERNAME/kelompok1-Pencarian-Katalog-Buku.git`
+2. `cd kelompok1-Pencarian-Katalog-Buku`
+3. `flutter pub get`
+4. `flutter run -d chrome`
+
+## Dokumentasi Minggu 1
+Screenshot diisi oleh EKA AFIF
