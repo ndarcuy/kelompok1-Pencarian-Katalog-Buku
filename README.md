@@ -10,7 +10,7 @@ Aplikasi pencarian katalog buku berbasis Flutter (Google Books API) dengan Fireb
 | EKA AFIF MAULANA | 112025005 | UI/UX Riwayat Peminjaman, Dokumentasi |
 
 ## Desain
-Link Figma: diisi oleh FIRLI
+https://www.figma.com/design/V5V6yp4NG2kBGpElGRtQO3/Pencarian_Katalog?node-id=6-3&t=4z9QuOPrlofPH7Dd-0
 
 ## Teknologi
 Flutter, Google Books API, Firebase Cloud Firestore
