@@ -21,9 +21,14 @@ Flutter, Google Books API, Firebase Cloud Firestore
 3. `flutter pub get`
 4. `flutter run -d chrome`
 
-### Wireframe Figma
-![Login](docs/screenshots/login.png)
-![Katalog Buku](docs/screenshots/katalog.png)
-![Detail Buku](docs/screenshots/detail_buku.png)
-![Form Peminjaman](docs/screenshots/form_peminjaman.png)
-![Riwayat Peminjaman](docs/screenshots/riwayat_peminjaman.png)
+## Wireframe Figma
+
+<p align="center">
+  <img src="docs/screenshots/login.png" width="200" alt="Login">
+  <img src="docs/screenshots/katalog.png" width="200" alt="Katalog Buku">
+  <img src="docs/screenshots/detail_buku.png" width="200" alt="Detail Buku">
+</p>
+<p align="center">
+  <img src="docs/screenshots/form_peminjaman.png" width="200" alt="Form Peminjaman">
+  <img src="docs/screenshots/riwayat_peminjaman.png" width="200" alt="Riwayat Peminjaman">
+</p>
